@@ -9,6 +9,6 @@ The application allows user to load any image file and process it. An image can 
 * negative
 * grayscaling
 * toning\
-Proccessed image can be saved to a new file any time. 
+Proccessed image can be saved to a new file any time.\
 **3. Technology** \
 Application was written in Java 8. User's interface was created by using Swing libraries.
