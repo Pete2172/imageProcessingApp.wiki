@@ -8,5 +8,5 @@ The application allows user to load any image file and process it. An image can 
 * brightness
 * negative
 * grayscaling
-* toning *
+* toning\
 Proccessed image can be saved to a new file any time.
